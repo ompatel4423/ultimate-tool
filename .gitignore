@@ -1,0 +1,22 @@
+# PyInstaller Build & Distribution Artifacts (uploaded to GitHub Releases instead)
+build/
+dist/
+
+# Python Bytecode & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Large binary archives
+*.zip
+*.exe
